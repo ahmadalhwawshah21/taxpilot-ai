@@ -1,0 +1,29 @@
+{
+  "version": "2026.12-mvp",
+  "currency": "JOD",
+  "note": "Illustrative rules for the MVP. Must be verified against official ISTD guidance before real use.",
+  "sales_tax": {
+    "standard": 0.16,
+    "reduced_4": 0.04,
+    "zero": 0.0,
+    "exempt": 0.0
+  },
+  "category_to_rate": {
+    "electronics": "standard",
+    "services": "standard",
+    "office_supplies": "standard",
+    "consulting": "standard",
+    "basic_food": "reduced_4",
+    "exports": "zero",
+    "medical": "exempt",
+    "education": "exempt"
+  },
+  "income_tax": {
+    "corporate_rate": 0.20,
+    "note": "Illustrative flat rate on estimated profit (sales - purchases). Real rates depend on sector."
+  },
+  "audit": {
+    "large_invoice_threshold": 5000,
+    "round_amount_min": 1000
+  }
+}

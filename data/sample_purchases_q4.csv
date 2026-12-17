@@ -1,0 +1,6 @@
+invoice_id,date,type,party,party_tax_id,category,amount,stated_tax
+P-2001,2026-10-05,purchase,Office World,TX-55120,office_supplies,400,64
+P-2002,2026-10-12,purchase,Cloud Hosting JO,TX-88231,services,1000,160
+P-2003,2026-10-30,purchase,Laptop Store,,electronics,2000,320
+P-2004,2026-11-07,purchase,Legal Advisors,TX-11007,consulting,750,120
+P-2005,2026-11-20,purchase,Office World,TX-55120,office_supplies,-150,-24
